@@ -1,0 +1,26 @@
+# Segurança do Trabalho: Normas e Procedimentos
+
+## 1. Equipamentos de Proteção Individual (EPI)
+O uso de EPI é obrigatório em todas as áreas de risco. Os principais equipamentos incluem:
+- Capacetes de segurança: Proteção contra impactos e quedas de objetos.
+- Luvas de proteção: Necessárias para manuseio de materiais químicos ou abrasivos.
+- Botas com biqueira de aço: Proteção para os pés em áreas de construção.
+- Protetores auriculares: Obrigatórios em ambientes com ruído acima de 85 dB.
+
+## 2. Normas Regulamentadoras (NRs)
+- NR-1: Disposições Gerais sobre segurança e saúde no trabalho.
+- NR-6: Regulamenta o uso de Equipamentos de Proteção Individual.
+- NR-10: Segurança em instalações e serviços em eletricidade.
+- NR-35: Trabalho em altura, estabelecendo requisitos de proteção.
+
+## 3. Prevenção de Incêndios
+- Extintores de incêndio devem estar sinalizados e desobstruídos.
+- Extintores de Água (Tipo A): Usados para madeira, papel e tecidos.
+- Extintores de CO2 (Tipo B e C): Usados para líquidos inflamáveis e equipamentos elétricos.
+
+## 4. Procedimentos de Emergência
+Em caso de acidente:
+1. Mantenha a calma e afaste-se do perigo imediato.
+2. Acione o alarme de emergência.
+3. Comunique o técnico de segurança ou supervisor da área.
+4. Preste os primeiros socorros apenas se for treinado.
