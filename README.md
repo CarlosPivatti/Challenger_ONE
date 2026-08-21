@@ -47,6 +47,8 @@ python -m streamlit run src/app.py
 
 Abra `http://localhost:8501`. A opção de complementar com a web fica na barra
 lateral. As fontes externas não substituem a verificação de normas oficiais.
+O arquivo `.streamlit/config.toml` desativa o watcher de arquivos para evitar
+avisos de módulos opcionais do `transformers` que não são usados pelo projeto.
 
 ## Validação realizada
 

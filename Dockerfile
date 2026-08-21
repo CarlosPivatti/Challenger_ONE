@@ -14,6 +14,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY src ./src
 COPY vector_db ./vector_db
 COPY data ./data
+COPY .streamlit ./.streamlit
 COPY .env.example ./.env.example
 
 EXPOSE 8501
