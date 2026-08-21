@@ -1,0 +1,9 @@
+.git
+.github
+logs
+src/__pycache__
+*.pyc
+.env
+README.md
+docs/screenshots
+IhB0NmMm - challenge-aluraagente-one-ia-for-tech-pt-br.json

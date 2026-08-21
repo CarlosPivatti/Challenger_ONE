@@ -99,3 +99,40 @@ O projeto está preparado para a publicação, mas ainda requer ações externas
 
 Esses itens dependem de uma conta OCI, credenciais e URL de publicação, que não
 fazem parte deste workspace local.
+
+## Deploy na OCI
+
+O projeto inclui um `Dockerfile` para publicação como imagem no OCI Container
+Registry (OCIR) e execução em OCI Container Instances ou OCI Compute.
+
+### 1. Construir e testar a imagem localmente
+
+```powershell
+docker build -t challenger-one-seguranca:latest .
+docker run --rm -p 8501:8501 challenger-one-seguranca:latest
+```
+
+Abra `http://localhost:8501` e confirme o funcionamento antes de publicar.
+
+### 2. Publicar no OCIR
+
+No console OCI, crie um repositório privado no Container Registry e obtenha o
+endpoint no formato `<regiao>.ocir.io`. Crie um Auth Token em Identity > Users
+> Auth Tokens e faça login sem colocar o token em arquivos ou no Git:
+
+```powershell
+docker login <regiao>.ocir.io
+docker tag challenger-one-seguranca:latest <regiao>.ocir.io/<namespace>/challenger-one-seguranca:latest
+docker push <regiao>.ocir.io/<namespace>/challenger-one-seguranca:latest
+```
+
+### 3. Executar na OCI
+
+Crie uma Container Instance usando a imagem do OCIR, libere a porta `8501` e
+configure a variável `HF_TOKEN` somente no campo de variáveis/segredos da OCI,
+se a geração por LLM for desejada. Não é necessário configurar token para o
+modo extrativo local.
+
+Copie a URL pública da instância, teste o chat e registre uma captura de tela
+ou vídeo da execução em nuvem em `docs/screenshots/`. Depois atualize esta
+seção com a URL publicada e faça um novo commit.
