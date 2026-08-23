@@ -75,6 +75,10 @@ Os prints abaixo devem mostrar o agente funcionando. Salve as imagens em
 
 ![Fontes com arquivo e página](docs/screenshots/Captura%20de%20tela%202026-08-21%20140303.png)
 
+### Execução publicada na OCI
+
+![Agente funcionando na OCI](docs/screenshots/func_OCI.png)
+
 ### Bloqueio de pergunta fora do escopo
 
 ![Recusa de pergunta fora de Segurança do Trabalho](docs/screenshots/Captura%20de%20tela%202026-08-21%20143639.png)
@@ -134,6 +138,8 @@ Crie uma Container Instance usando a imagem do OCIR, libere a porta `8501` e
 configure a variável `HF_TOKEN` somente no campo de variáveis/segredos da OCI,
 se a geração por LLM for desejada. Não é necessário configurar token para o
 modo extrativo local.
+
+Aplicação publicada: http://163.176.26.106:8501/
 
 Copie a URL pública da instância, teste o chat e registre uma captura de tela
 ou vídeo da execução em nuvem em `docs/screenshots/`. Depois atualize esta
